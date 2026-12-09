@@ -4,6 +4,9 @@
 var WA='https://wa.me/5519990154516?text=';
 var APP='Digite os dados de acesso que enviamos no WhatsApp.';
 var SUP='O suporte confirma o aplicativo ideal para o seu modelo. É só mandar uma foto da etiqueta da TV.';
+var LUPA=['Conecte a TV à internet.','Na tela inicial, abra a loja de aplicativos e clique na lupa (pesquisa).','Pesquise por um destes aplicativos: Zuxo Player, Cortex Play, Qplay, Quick Player, Big Player, Lótus ou Quick Pro.','Instale o aplicativo e avise o nosso suporte qual você instalou.','O suporte configura o seu acesso e você já pode assistir.'];
+var DL=['Instale o aplicativo Downloader pela loja de aplicativos do aparelho.','Abra o Downloader e digite, no topo da tela, o código que o suporte enviar. Depois aperte OK.','Autorize tudo o que o aparelho pedir e finalize a instalação.','Abra o aplicativo e entre com os dados de acesso enviados no WhatsApp.'];
+var FS=['Na tela inicial, abra Buscar e instale o aplicativo Downloader.','Vá em Configurações > Minha Fire TV > Opções do desenvolvedor e permita instalar apps desconhecidos para o Downloader.'].concat(DL.slice(1));
 var D={
 canais:{i:'📡',t:'Canais ao vivo',p:'Canais organizados por categoria dentro do aplicativo, como notícias, variedades, documentários, esportes, infantis e canais de outros países.',l:['Guia de programação, conforme o aplicativo','Favoritos para achar seus canais rápido','A grade pode mudar com o tempo: confira tudo no teste grátis']},
 futebol:{i:'⚽',t:'Futebol',p:'Canais esportivos com transmissão de jogos. A programação depende de cada canal.',l:['Teste no dia de um jogo para ver como fica na sua internet','Para a imagem ficar estável, prefira cabo de rede ou Wi-Fi 5 GHz','Pode haver pequeno atraso em relação à TV tradicional']},
@@ -12,18 +15,16 @@ series:{i:'📺',t:'Séries',p:'Temporadas organizadas por episódio, ótimas pa
 infantil:{i:'🧸',t:'Infantil',p:'Canais e desenhos para a criançada se divertir.',l:['A maioria dos aplicativos permite bloquear categorias com senha (controle parental)','Dica: crie uma lista de favoritos só com os canais infantis']},
 esportes:{i:'🏁',t:'Esportes',p:'Além do futebol, há canais com lutas, automobilismo, basquete, tênis e outras modalidades.',l:['Disponibilidade conforme a programação de cada canal','Teste no horário do evento que você quer assistir']},
 smarttv:{i:'📺',t:'Smart TV',p:'Escolha a marca da sua TV:',tabs:[
-['Samsung',['Conecte a TV à internet.','Aperte Home e abra a loja de aplicativos (Apps).','Procure o aplicativo de IPTV indicado pelo suporte (como IBO Player ou SS IPTV).','Abra o app e '+APP.toLowerCase(),'Aguarde carregar e escolha o que assistir.'],SUP],
-['LG',['Conecte a TV à internet.','Abra a LG Content Store.','Procure o aplicativo de IPTV indicado pelo suporte (como IBO Player ou SS IPTV).','Abra o app e '+APP.toLowerCase(),'Aguarde carregar e escolha o que assistir.'],SUP],
-['Roku',['A Roku tem poucas opções de aplicativos de IPTV, então o caminho mais comum é espelhar a tela.','Nas configurações da Roku, ative o espelhamento de tela.','No Android use Smart View ou Transmitir. No Windows, aperte Win + K.','Abra o aplicativo de IPTV no celular ou computador e entre com seus dados.'],'Um Fire Stick ou TV Box ligado na HDMI costuma ser mais estável. Fale com o suporte informando o modelo da sua Roku.'],
-['Google TV / Android TV',['Abra a Google Play Store na TV.','Procure o aplicativo indicado pelo suporte (como IPTV Smarters, XCIPTV ou TiviMate).','Instale e abra o app.',APP,'Escolha canais, filmes ou séries.'],'Costuma ser o tipo de TV mais simples de configurar.']
+['Samsung, LG e Roku',LUPA,'Os nomes na loja podem variar. Se não achar um, tente outro da lista ou fale com o suporte.'],
+['TCL, Philips e Google TV',DL,'O suporte envia o código do Downloader. O mesmo método serve para TV Box e Fire Stick.']
 ]},
 box:{i:'📦',t:'TV Box e Fire Stick',p:'Escolha o seu aparelho:',tabs:[
-['TV Box Android',['Conecte a TV Box na HDMI e na internet.','Abra a Google Play Store.','Instale o aplicativo indicado pelo suporte (como IPTV Smarters ou XCIPTV).',APP],'Se a sua TV Box não tiver Play Store, o suporte orienta outra forma de instalar.'],
-['Fire Stick',['Na tela inicial, abra Buscar e instale o aplicativo Downloader.','Vá em Configurações > Minha Fire TV > Opções do desenvolvedor e permita instalar apps desconhecidos para o Downloader.','Abra o Downloader e digite o código ou link que o suporte enviar.','Instale e abra o aplicativo.',APP],'Os menus mudam um pouco entre versões do Fire OS. O suporte guia você.']
+['TV Box Android',['Conecte a TV Box na HDMI e na internet.'].concat(DL),'Se tiver dúvida, mande o modelo da sua TV Box no WhatsApp.'],
+['Fire Stick',FS,'Os menus mudam um pouco entre versões do Fire OS. O suporte guia você.']
 ]},
 celular:{i:'📱',t:'Smartphone',p:'Escolha o seu sistema:',tabs:[
-['iPhone / iPad',['Abra a App Store.','Procure o aplicativo indicado pelo suporte (como IPTV Smarters Pro).','Instale e abra o app.',APP],'Prefira Wi-Fi: em dados móveis o consumo é alto.'],
-['Android',['Abra a Google Play Store.','Procure o aplicativo indicado pelo suporte (como IPTV Smarters ou XCIPTV).','Instale e abra o app.',APP],'Prefira Wi-Fi: em dados móveis o consumo é alto.']
+['iPhone / iPad',['Abra a App Store.','Pesquise o aplicativo que o nosso suporte indicar.','Instale e abra o app.',APP],'Prefira Wi-Fi: em dados móveis o consumo é alto.'],
+['Android',['Abra a Google Play Store.','Pesquise o aplicativo que o nosso suporte indicar.','Instale e abra o app.',APP],'Prefira Wi-Fi: em dados móveis o consumo é alto.']
 ]},
 pc:{i:'💻',t:'Computador',p:'Escolha o seu sistema:',tabs:[
 ['Windows',['Baixe o VLC no site oficial: videolan.org.','Abra o VLC e aperte Ctrl + N.','Cole o link da lista que enviamos no WhatsApp e clique em Reproduzir.'],'Se preferir, o suporte indica um aplicativo de IPTV para Windows.'],
