@@ -34,3 +34,8 @@ body.lock{overflow:hidden}
 .m-panel[hidden]{display:none}
 .m-tip{margin-top:16px;padding:12px 14px;border-left:3px solid var(--blue);background:rgba(0,191,255,.08);border-radius:8px;font-size:.9rem;color:rgba(255,255,255,.85)}
 .m-in .btn{margin-top:22px;width:100%}
+
+/* Links para guias completos */
+.more-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.more-links a{padding:10px 20px;border:1px solid var(--border);border-radius:999px;transition:.3s}
+.more-links a:hover{border-color:var(--magenta);box-shadow:0 0 18px rgba(255,0,255,.5);transform:translateY(-3px)}

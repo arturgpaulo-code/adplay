@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://adplaytv.com.br/</loc>
-  </url>
+  <url><loc>https://adplaytv.com.br/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://adplaytv.com.br/iptv-smart-tv/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://adplaytv.com.br/iptv-fire-stick/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://adplaytv.com.br/iptv-celular/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://adplaytv.com.br/iptv-computador/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://adplaytv.com.br/iptv-tv-box/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>

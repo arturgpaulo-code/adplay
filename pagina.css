@@ -1,0 +1,13 @@
+/* AD PLAY - pagina.css (páginas de guia) */
+.page-hero{padding:140px 0 30px;text-align:center}
+.page-hero h1{margin-bottom:6px}
+.crumbs{font-size:.85rem;color:rgba(255,255,255,.6);margin-bottom:16px}
+.crumbs a{color:var(--blue)}
+.prose{width:min(820px,92%);margin:0 auto}
+.prose h2{font-family:var(--font-d);font-size:1.5rem;margin:8px 0 14px}
+.prose>ul{margin:0 0 34px 22px;color:rgba(255,255,255,.85)}
+.prose li{margin:8px 0}
+.box{padding:26px;border-radius:20px;background:var(--card);border:1px solid var(--border);margin-bottom:22px}
+.box h3{font-size:1.15rem;margin-bottom:6px}
+.box ol{margin:12px 0 0 22px;color:rgba(255,255,255,.85)}
+.tip{margin-top:14px;padding:12px 14px;border-left:3px solid var(--blue);background:rgba(0,191,255,.08);border-radius:8px;font-size:.92rem;color:rgba(255,255,255,.85)}
