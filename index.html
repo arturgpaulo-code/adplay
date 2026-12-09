@@ -52,11 +52,10 @@
   </a>
   <nav class="links" id="links">
     <a href="#beneficios">Benefícios</a>
+    <a href="#iptv">O que é IPTV</a>
+    <a href="#guias">Guias</a>
     <a href="#planos">Planos</a>
-    <a href="#">Dispositivos</a>
     <a href="#faq">Dúvidas</a>
-<a href="#iptv">O que é IPTV</a>
-<a href="#guias">Guias</a>
   </nav>
   <a class="btn btn-sm btn-wa" href="https://wa.me/5519990154516?text=Ol%C3%A1!%20Quero%20um%20teste%20gr%C3%A1tis%20da%20AD%20PLAY" target="_blank" rel="noopener">Teste grátis</a>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -106,9 +105,10 @@
   <div class="wrap grid g3">
     <div class="stat reveal"><strong data-count="24" data-suffix="h">0</strong><span>Suporte disponível</span></div>
     <div class="stat reveal"><strong data-count="4" data-suffix="K">0</strong><span>Conteúdo compatível em 4K</span></div>
-    <div class="stat reveal"><strong data-count="7" data-suffix="">0</strong><span>Tipos de  compatíveis</span></div>
+    <div class="stat reveal"><strong data-count="7" data-suffix="">0</strong><span>Tipos de dispositivos compatíveis</span></div>
   </div>
 </section>
+
 <!-- O QUE É IPTV -->
 <section class="section" id="iptv">
   <div class="wrap">
@@ -157,6 +157,7 @@
   <button class="m-close" id="m-close" aria-label="Fechar">×</button>
   <div id="m-body"></div>
 </dialog>
+
 <!-- COMO COMEÇAR -->
 <section class="section" id="como-funciona">
   <div class="wrap">
@@ -212,6 +213,7 @@
     </div>
   </div>
 </section>
+
 <!-- CHAMADA FINAL -->
 <section class="final">
   <div class="wrap reveal">
@@ -237,21 +239,6 @@
 </a>
 
 <script src="script.js" defer></script>
-  <script src="extras.js" defer></script>
-
-<script>
-function toggleDevice(element) {
-  const wasActive = element.classList.contains("active");
-
-  document.querySelectorAll(".devices .dev").forEach(device => {
-    device.classList.remove("active");
-  });
-
-  if (!wasActive) {
-    element.classList.add("active");
-  }
-}
-</script>
-
+<script src="extras.js" defer></script>
 </body>
 </html>
