@@ -30,6 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extras.css">
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"AD PLAY","slogan":"Sua TV, do seu jeito!","url":"https://adplaytv.com.br/"}
@@ -107,7 +108,54 @@
     <div class="stat reveal"><strong data-count="7" data-suffix="">0</strong><span>Tipos de dispositivos compatíveis</span></div>
   </div>
 </section>
+<!-- O QUE É IPTV -->
+<section class="section" id="iptv">
+  <div class="wrap">
+    <h2 class="title reveal">O que é <span class="grad">IPTV</span>?</h2>
+    <p class="lead reveal">IPTV é televisão entregue pela internet, no lugar de antena, cabo ou satélite. Você assiste por um aplicativo, no aparelho que já tem em casa.</p>
+    <div class="grid g3">
+      <article class="card reveal"><div class="ico">🌐</div><h3>TV pela internet</h3><p>Canais, filmes e séries chegam pela sua conexão, sem antena e sem decodificador.</p></article>
+      <article class="card reveal"><div class="ico">🧩</div><h3>O que você precisa</h3><p>Internet estável, um aparelho compatível e um aplicativo. Nós ajudamos na instalação.</p></article>
+      <article class="card reveal"><div class="ico">⚡</div><h3>Qual internet?</h3><p>Como referência, por tela: cerca de 8 Mbps para SD, 15 Mbps para HD e 25 Mbps ou mais para 4K.</p></article>
+    </div>
+  </div>
+</section>
 
+<!-- O QUE PASSA NA TELA -->
+<section class="section" id="conteudo">
+  <div class="wrap">
+    <h2 class="title reveal">O que passa na <span class="grad">tela</span></h2>
+    <p class="lead reveal">Toque em uma categoria para ver como funciona.</p>
+    <div class="tiles">
+      <button class="tile reveal" data-open="canais"><span class="tile-ico">📡</span><strong>Canais ao vivo</strong><em>Ver detalhes</em></button>
+      <button class="tile reveal" data-open="futebol"><span class="tile-ico">⚽</span><strong>Futebol</strong><em>Ver detalhes</em></button>
+      <button class="tile reveal" data-open="filmes"><span class="tile-ico">🎬</span><strong>Filmes</strong><em>Ver detalhes</em></button>
+      <button class="tile reveal" data-open="series"><span class="tile-ico">📺</span><strong>Séries</strong><em>Ver detalhes</em></button>
+      <button class="tile reveal" data-open="infantil"><span class="tile-ico">🧸</span><strong>Infantil</strong><em>Ver detalhes</em></button>
+      <button class="tile reveal" data-open="esportes"><span class="tile-ico">🏁</span><strong>Esportes</strong><em>Ver detalhes</em></button>
+    </div>
+  </div>
+</section>
+
+<!-- GUIAS POR APARELHO -->
+<section class="section" id="guias">
+  <div class="wrap">
+    <h2 class="title reveal">Como assistir no <span class="grad">seu aparelho</span></h2>
+    <p class="lead reveal">Escolha o seu aparelho e veja o passo a passo.</p>
+    <div class="tiles">
+      <button class="tile reveal" data-open="smarttv"><span class="tile-ico">📺</span><strong>Smart TV</strong><em>Samsung · LG · Roku · Google TV</em></button>
+      <button class="tile reveal" data-open="box"><span class="tile-ico">📦</span><strong>TV Box e Fire Stick</strong><em>Android TV Box · Fire Stick</em></button>
+      <button class="tile reveal" data-open="celular"><span class="tile-ico">📱</span><strong>Smartphone</strong><em>iPhone · Android</em></button>
+      <button class="tile reveal" data-open="pc"><span class="tile-ico">💻</span><strong>Computador</strong><em>Windows · Mac</em></button>
+      <button class="tile reveal" data-open="semsmart"><span class="tile-ico">🔌</span><strong>TV sem Smart</strong><em>HDMI · Fire Stick · Notebook</em></button>
+    </div>
+  </div>
+</section>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <button class="m-close" id="m-close" aria-label="Fechar">×</button>
+  <div id="m-body"></div>
+</dialog>
 <!-- COMO COMEÇAR -->
 <section class="section" id="como-funciona">
   <div class="wrap">
@@ -128,7 +176,7 @@
     <p class="lead reveal">Escolha o plano ideal para você e aproveite o melhor custo-benefício.</p>
     <div class="grid g3 plans">
       <article class="plan reveal">
-        <h3>1ºMês</h3>
+        <h3>1º Mês</h3>
         <div class="price"><small>R$</small>29<small>,90/mês</small></div>
         <ul><li>30 dias de acesso</li><li>Sem fidelidade e sem multa</li><li>Suporte pelo WhatsApp</li></ul>
         <a class="btn btn-primary" href="https://wa.me/5519990154516?text=Olá!%20Quero%20contratar%20o%20plano%20Promocional%20de%201º%20Mês%20da%20AD%20PLAY." target="_blank" rel="noopener">Contratar Agora</a>
@@ -236,23 +284,6 @@
     </div>
   </div>
 </section>
-
-<!-- DEPOIMENTOS -->
-<section class="section" id="depoimentos">
-  <div class="wrap narrow">
-    <h2 class="title reveal">Quem usa, <span class="grad">recomenda</span></h2>
-    <div class="carousel reveal" id="carousel" aria-roledescription="carrossel">
-      <div class="track">
-        <figure class="slide"><div class="stars" aria-label="5 estrelas">★★★★★</div><blockquote>Instalei na TV da sala em poucos minutos e a família inteira aprovou. O suporte respondeu rápido.</blockquote><figcaption>Mariana S.</figcaption></figure>
-        <figure class="slide"><div class="stars" aria-label="5 estrelas">★★★★★</div><blockquote>Uso no celular durante o trabalho e na TV à noite. Tudo muito simples e sem travar.</blockquote><figcaption>Carlos E.</figcaption></figure>
-        <figure class="slide"><div class="stars" aria-label="5 estrelas">★★★★★</div><blockquote>As crianças amam o conteúdo infantil e eu consigo acompanhar meus jogos. Valeu cada centavo.</blockquote><figcaption>Patrícia L.</figcaption></figure>
-      </div>
-      <div class="dots" id="dots"></div>
-    </div>
-    <p class="hint">Depoimentos ilustrativos. Substitua por avaliações reais dos seus clientes.</p>
-  </div>
-</section>
-
 <!-- CHAMADA FINAL -->
 <section class="final">
   <div class="wrap reveal">
@@ -268,8 +299,6 @@
     <div><div class="brand-f">AD <b>PLAY</b></div><p>Sua TV, do seu jeito!</p></div>
     <div class="social">
       <a href="https://wa.me/5519990154516" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://t.me/seu_usuario" target="_blank" rel="noopener">Telegram</a>
-      <a href="https://instagram.com/seu_usuario" target="_blank" rel="noopener">Instagram</a>
     </div>
   </div>
   <p class="copy">© <span id="year"></span> AD PLAY. Todos os direitos reservados.</p>
@@ -280,6 +309,7 @@
 </a>
 
 <script src="script.js" defer></script>
+  <script src="extras.js" defer></script>
 
 <script>
 function toggleDevice(element) {
